@@ -1,5 +1,3 @@
-Welcome to the Minefinder wiki! This is a guide to contributing to the project.
-
 Please generally follow the guidelines for contributions:
 
 - Write [good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
